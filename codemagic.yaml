@@ -1,0 +1,180 @@
+workflows:
+  lingo-ai-release:
+    name: Lingo AI 0.8.0 Release APK
+    max_build_duration: 120
+    # No instance_type: use the account's default Mac build machine.
+    environment:
+      java: '17'
+      # PRIVATE: embedded release signing credentials. Do not publish this file.
+      vars:
+        CM_KEYSTORE_BASE64: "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"
+        CM_KEYSTORE_PASSWORD: "kiDYM3x08jKZHvuq8qZccaDSf4NaxLSP"
+        CM_KEY_ALIAS: "lingo_ai_release"
+        CM_KEY_PASSWORD: "kiDYM3x08jKZHvuq8qZccaDSf4NaxLSP"
+    scripts:
+      - name: Locate and extract Lingo AI source automatically
+        script: |
+          set -eu
+          python3 - <<'PY'
+          import os, re, shutil, stat, zipfile
+          from pathlib import Path, PurePosixPath
+
+          root = Path(os.environ['CM_BUILD_DIR']).resolve()
+          work = root / '.lingo-build'
+          if work.exists():
+              shutil.rmtree(work)
+          work.mkdir()
+          ignored = {'.git', '.gradle', '.lingo-build', 'build', '__MACOSX', 'node_modules'}
+
+          def walk(base):
+              for folder, dirs, files in os.walk(base):
+                  dirs[:] = sorted(d for d in dirs if d not in ignored and not d.startswith('.'))
+                  yield Path(folder), sorted(files)
+
+          def is_project(folder, files):
+              if not {'settings.gradle', 'build.gradle'}.issubset(files):
+                  return False
+              app = folder / 'app' / 'build.gradle'
+              manifest = folder / 'app/src/main/AndroidManifest.xml'
+              return app.is_file() and manifest.is_file() and bool(re.search(
+                  r"\bapplicationId\s*(?:=\s*)?['\"]com\.lingo\.android['\"]",
+                  app.read_text(encoding='utf-8')))
+
+          projects = [d for d, fs in walk(root) if is_project(d, fs)]
+          if len(projects) > 1:
+              raise SystemExit('ERROR: Multiple extracted Lingo AI projects found. Keep only the intended version.')
+          target = work / 'project'
+          if projects:
+              shutil.copytree(projects[0], target, ignore=shutil.ignore_patterns('.git', '.gradle', '.lingo-build', 'build', '*.zip'))
+          else:
+              archives = [d / f for d, fs in walk(root) for f in fs if f.lower().endswith('.zip')]
+              matches = []
+              for archive in archives:
+                  if not zipfile.is_zipfile(archive):
+                      continue
+                  with zipfile.ZipFile(archive) as z:
+                      names = set(z.namelist())
+                      for name in sorted(names):
+                          if PurePosixPath(name).name != 'settings.gradle':
+                              continue
+                          prefix = name[:-len('settings.gradle')]
+                          app = prefix + 'app/build.gradle'
+                          if prefix + 'build.gradle' not in names or app not in names or prefix + 'app/src/main/AndroidManifest.xml' not in names:
+                              continue
+                          if re.search(r"\bapplicationId\s*(?:=\s*)?['\"]com\.lingo\.android['\"]", z.read(app).decode('utf-8')):
+                              matches.append((archive, prefix))
+              if not matches:
+                  raise SystemExit('ERROR: No Lingo AI Android source project found. Commit the source ZIP or extracted project to this branch.')
+              if len(matches) != 1:
+                  raise SystemExit('ERROR: Multiple Lingo AI source projects found in ZIPs. Keep only the intended version.')
+              archive, prefix = matches[0]
+              print('Selected ZIP:', archive.relative_to(root), flush=True)
+              target.mkdir()
+              with zipfile.ZipFile(archive) as z:
+                  for info in z.infolist():
+                      if not info.filename.startswith(prefix):
+                          continue
+                      rel = info.filename[len(prefix):]
+                      if not rel:
+                          continue
+                      path = PurePosixPath(rel)
+                      if path.is_absolute() or '..' in path.parts or '\\' in rel or stat.S_ISLNK(info.external_attr >> 16):
+                          raise SystemExit('ERROR: Unsafe ZIP entry: ' + info.filename)
+                      out = target.joinpath(*path.parts)
+                      if info.is_dir():
+                          out.mkdir(parents=True, exist_ok=True)
+                      else:
+                          out.parent.mkdir(parents=True, exist_ok=True)
+                          with z.open(info) as src, out.open('wb') as dst:
+                              shutil.copyfileobj(src, dst)
+          if not is_project(target, [p.name for p in target.iterdir()]):
+              raise SystemExit('ERROR: Extracted project validation failed.')
+          print('Project ready:', target)
+          PY
+      - name: Prepare Gradle 8.9 and Android SDK 35
+        script: |
+          set -eu
+          WORK="$CM_BUILD_DIR/.lingo-build"
+          java -version
+          curl --fail --location --retry 3 --silent --show-error https://services.gradle.org/distributions/gradle-8.9-bin.zip -o "$WORK/gradle-8.9-bin.zip"
+          curl --fail --location --retry 3 --silent --show-error https://services.gradle.org/distributions/gradle-8.9-bin.zip.sha256 -o "$WORK/gradle-8.9-bin.zip.sha256"
+          python3 - <<'PY'
+          import hashlib, os
+          from pathlib import Path
+          w = Path(os.environ['CM_BUILD_DIR']) / '.lingo-build'
+          expected = (w/'gradle-8.9-bin.zip.sha256').read_text().strip().split()[0]
+          actual = hashlib.sha256((w/'gradle-8.9-bin.zip').read_bytes()).hexdigest()
+          if actual.lower() != expected.lower():
+              raise SystemExit('ERROR: Gradle checksum mismatch.')
+          PY
+          unzip -q "$WORK/gradle-8.9-bin.zip" -d "$WORK"
+          chmod +x "$WORK/gradle-8.9/bin/gradle"
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-}}"
+          if [ -z "$SDK_ROOT" ] || [ ! -d "$SDK_ROOT" ]; then
+            echo 'ERROR: Android SDK not found on build machine.'; exit 1
+          fi
+          SDKMANAGER="$(command -v sdkmanager || true)"
+          if [ -z "$SDKMANAGER" ]; then
+            SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager -print | head -n 1)"
+          fi
+          test -n "$SDKMANAGER"
+          "$SDKMANAGER" --sdk_root="$SDK_ROOT" 'platforms;android-35' 'build-tools;34.0.0' 'build-tools;35.0.0' 'platform-tools'
+          printf 'sdk.dir=%s\n' "$SDK_ROOT" > "$WORK/project/local.properties"
+          "$WORK/gradle-8.9/bin/gradle" --version
+      - name: Configure permanent release signing
+        script: |
+          set -eu
+          : "${CM_KEYSTORE_BASE64:?Missing embedded keystore}"
+          : "${CM_KEYSTORE_PASSWORD:?Missing signing password}"
+          : "${CM_KEY_ALIAS:?Missing signing alias}"
+          : "${CM_KEY_PASSWORD:?Missing signing key password}"
+          umask 077
+          python3 - <<'PY'
+          import os, base64, hashlib
+          from pathlib import Path
+          path = Path(os.environ['CM_BUILD_DIR']) / '.lingo-build' / 'release.jks'
+          data = base64.b64decode(os.environ['CM_KEYSTORE_BASE64'], validate=True)
+          if hashlib.sha256(data).hexdigest() != '9146e502bdee712db6fa4bfd16d69982ab4fc23cf4cb24bfb95959825bbeb8a8':
+              raise SystemExit('ERROR: Embedded keystore checksum mismatch.')
+          path.write_bytes(data)
+          path.chmod(0o600)
+          PY
+          keytool -list -keystore "$CM_BUILD_DIR/.lingo-build/release.jks" -storepass:env CM_KEYSTORE_PASSWORD -alias "$CM_KEY_ALIAS" > /dev/null
+          cd "$CM_BUILD_DIR/.lingo-build/project"
+          cat >> app/build.gradle <<'GRADLE'
+
+          // Release signing from the embedded Codemagic keystore.
+          android {
+              signingConfigs {
+                  release {
+                      storeFile file(new File(System.getenv('CM_BUILD_DIR'), '.lingo-build/release.jks'))
+                      storePassword System.getenv('CM_KEYSTORE_PASSWORD')
+                      keyAlias System.getenv('CM_KEY_ALIAS')
+                      keyPassword System.getenv('CM_KEY_PASSWORD')
+                  }
+              }
+              buildTypes {
+                  release {
+                      signingConfig signingConfigs.release
+                  }
+              }
+          }
+          GRADLE
+      - name: Build and verify signed release APK
+        script: |
+          set -eu
+          WORK="$CM_BUILD_DIR/.lingo-build"
+          cd "$WORK/project"
+          "$WORK/gradle-8.9/bin/gradle" --no-daemon --stacktrace :app:assembleRelease
+          APK="$WORK/project/app/build/outputs/apk/release/app-release.apk"
+          test -f "$APK"
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-}}"
+          VERIFY="$SDK_ROOT/build-tools/35.0.0/apksigner"
+          mkdir -p "$CM_BUILD_DIR/artifacts"
+          "$VERIFY" verify --verbose --print-certs "$APK" > "$CM_BUILD_DIR/artifacts/signature-verification.txt"
+          cat "$CM_BUILD_DIR/artifacts/signature-verification.txt"
+          rm -f "$WORK/release.jks"
+          cp "$APK" "$CM_BUILD_DIR/artifacts/Lingo-AI-0.8.0-release.apk"
+    artifacts:
+      - artifacts/*.apk
+      - artifacts/signature-verification.txt
